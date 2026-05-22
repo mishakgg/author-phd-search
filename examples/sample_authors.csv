@@ -1,0 +1,2 @@
+filename,doi,paper_title,publication_year,author_position,author_name,author_institution,author_country,orcid,openalex_author_id,evidence_excerpt,evidence_source_url,evidence_method,manual_phd_year
+sample.pdf,10.0000/example,Example Paper,2020,1,Jane Example,Example University,United States,,,"Jane Example Curriculum Vitae. Education: Ph.D. in Economics, Example University, 2016.",https://example.edu/jane-cv.pdf,manual_fixture,2016
